@@ -1,16 +1,109 @@
-## Hi there 👋
+# Hi there, I'm Muthesh K! 👋
 
-<!--
-**Muthesh2004/Muthesh2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Aspiring Software Developer | Exploring Data Science & AI
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a postgraduate student pursuing MCA at PES University, passionate about software development, web technologies, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical projects, exploring new technologies, and continuously improving my technical skills.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Currently pursuing MCA at PES University.
+- 💻 Interested in Software Development and Full Stack Development.
+- 🌱 Currently learning Data Science with AI.
+- ⚡ Exploring Python, Data Analytics and Artificial Intelligence.
+- 🚀 Building projects to strengthen my development skills.
+- 🎯 Open to Internship and Full-Time Opportunities.
+
+---
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- JavaScript
+- Python
+- HTML5
+- CSS3
+
+**Frontend Development**
+- React.js
+- Tailwind CSS
+- Redux
+
+**Backend Development**
+- Node.js
+- Express.js
+- REST APIs
+
+**Database**
+- MongoDB
+
+**Tools & Technologies**
+- Git
+- GitHub
+- VS Code
+- npm
+
+---
+
+### 📂 Projects
+
+Here are some of the projects I've worked on:
+
+**1. Online Toy Store**
+- Full-stack e-commerce web application.
+- Built using React.js, Node.js, Express.js and MongoDB.
+- Features include authentication, product browsing, cart management and wishlist functionality.
+
+**2. Online Pizza Shop**
+- Full-stack pizza ordering application.
+- Developed using React.js, Node.js and MongoDB.
+- Includes user authentication, shopping cart and order placement.
+
+**3. Online Milk Delivery System**
+- Web application for managing milk products and customer orders.
+- Built using React.js, Express.js and MongoDB.
+- Includes authentication, product management, cart and checkout.
+
+**4. Gas Booking Portal**
+- Full-stack gas booking management application.
+- Built using React.js, Node.js and MongoDB.
+- Includes booking management, payment options and order history.
+
+---
+
+### 📚 Currently Learning
+
+- Data Science
+- Artificial Intelligence
+- Python for Data Analysis
+- Data Visualization
+- Machine Learning Fundamentals
+
+---
+
+### 🎯 Career Interests
+
+- Software Development
+- Frontend Development
+- Full Stack Development
+- Data Analytics
+- Data Science & AI
+
+---
+
+### 🤝 Let's Connect
+
+I'm always interested in learning, collaborating on projects and connecting with fellow developers.
+
+**GitHub:** @Muthesh2004
+
+**LinkedIn:** Muthesh K
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Keep Learning | Keep Building | Keep Growing*
